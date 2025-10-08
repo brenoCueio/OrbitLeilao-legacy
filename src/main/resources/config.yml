@@ -1,0 +1,56 @@
+auction:
+  base-seconds: 60
+  bid-extend-seconds: 30
+  extend-mode: "reset"
+  increment:
+    mode: "fixed"
+    fixed: 1.0
+    percent: 5.0
+  start-fee-percent: 5.0
+  sell-tax-percent: 2.5
+  allow-self-bid: false
+  bin-enabled: true
+  cooldown-seconds: 30
+  anti-snipe:
+    enabled: true
+    threshold: 10
+    extra: 10
+  currency-symbol: "R$ "
+  currency-format: "#,##0.00"
+  broadcast-prefix: "&d&l[Leilão]"
+  gui:
+    title: "&dLeilão em Andamento"
+    filler-item: "STAINED_GLASS_PANE"
+    size: 27
+    slots:
+      item: 13
+      info: 11
+      time: 15
+  queue:
+    title: "&dFila de Leilões"
+  sounds:
+    open: "CLICK"
+    bid: "ORB_PICKUP"
+    end: "LEVEL_UP"
+storage:
+  type: "yaml"
+mailbox:
+  enabled: true
+  max-items-per-player: 36
+placeholders:
+  enabled: true
+messages:
+  cooldown: "&cAguarde {seconds}s para iniciar outro leilão."
+  no-item: "&cSegure um item na mão para leiloar."
+  bin-disabled: "&cBIN está desativado no momento."
+  bin-less-than-price: "&cO BIN deve ser maior que o lance inicial."
+  not-enough-money: "&cVocê não tem dinheiro suficiente."
+  auction-queued: "&eSeu leilão foi adicionado à fila."
+  no-auction: "&cNão há leilões em andamento."
+  cannot-bid-own: "&cVocê não pode participar do seu próprio leilão."
+  bin-not-available: "&cBIN não está disponível neste leilão."
+  bid-too-low: "&cLance mínimo: {amount}"
+  mailbox-empty: "&eSeu correio está vazio."
+  mailbox-withdraw: "&aItens retirados do correio."
+  auction-cancelled: "&aLeilão cancelado."
+  no-time: "00:00"

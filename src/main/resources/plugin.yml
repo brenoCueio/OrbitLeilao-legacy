@@ -1,0 +1,56 @@
+name: OrbitLeilao
+main: com.vetorial.orbitleilao.OrbitLeilao
+version: 1.8-v1.1.0
+author: Breno Coelho
+depend: [Vault]
+softdepend: [PlaceholderAPI]
+commands:
+  leiloar:
+    description: Inicia um leilão com o item na sua mão.
+    usage: /leiloar <precoInicial> [bin]
+    permission: orbitleilao.leiloar
+  lance:
+    description: Dá um lance no leilão atual.
+    usage: /lance <valor|bin>
+    permission: orbitleilao.lance
+  leilao:
+    description: Abre a janela do leilão atual.
+    permission: orbitleilao.view
+  leiloes:
+    description: Abre a janela com o leilão atual e a fila.
+    permission: orbitleilao.view
+  cancelarleilao:
+    description: Cancela o leilão em andamento.
+    permission: orbitleilao.admin.cancel
+  orbitleilao:
+    description: Comandos administrativos.
+    permission: orbitleilao.admin.reload
+permissions:
+  orbitleilao.*:
+    description: Todas as permissões do OrbitLeilao
+    default: op
+    children:
+      orbitleilao.leiloar: true
+      orbitleilao.lance: true
+      orbitleilao.view: true
+      orbitleilao.sacar: true
+      orbitleilao.admin.cancel: true
+      orbitleilao.admin.reload: true
+  orbitleilao.leiloar:
+    description: Permite iniciar leilões
+    default: true
+  orbitleilao.lance:
+    description: Permite dar lances
+    default: true
+  orbitleilao.view:
+    description: Permite visualizar a GUI de leilões
+    default: true
+  orbitleilao.sacar:
+    description: Permite sacar itens do correio
+    default: true
+  orbitleilao.admin.cancel:
+    description: Cancela leilões
+    default: op
+  orbitleilao.admin.reload:
+    description: Recarrega o plugin
+    default: op
